@@ -117,29 +117,41 @@
     <section id="results">
       <h2>Held-out test set results</h2>
       <p class="lead">
-        The values below summarize the ROC-AUC and AF detection outcomes at
-        validation-selected classification thresholds.
+        The values below summarize performance on the shared held-out test set
+        (n = 1,238), using classification thresholds selected on the validation set.
+        Precision, recall, and F1-score refer to the AF class.
       </p>
       <div class="grid">
         <article class="card">
           <div class="metric">0.766</div>
           <h3>Logistic Regression</h3>
-          <p class="small">AF detected: 69 / 113 (61.1%)</p>
+          <p class="small">Threshold: 0.58 · AF detected: 69 / 113 (61.1%)</p>
+          <p class="small">Precision: 0.1885 · Recall: 0.6106 · F1: 0.2881</p>
+          <p class="small">Specificity: 0.7360 · AP: 0.1902</p>
+          <p class="small">TN: 828 · FP: 297 · FN: 44 · TP: 69</p>
         </article>
         <article class="card">
           <div class="metric">0.870</div>
           <h3>Support Vector Machine</h3>
-          <p class="small">AF detected: 44 / 113 (38.9%)</p>
+          <p class="small">Threshold: 0.23 · AF detected: 44 / 113 (38.9%)</p>
+          <p class="small">Precision: 0.6769 · Recall: 0.3894 · F1: 0.4944</p>
+          <p class="small">Specificity: 0.9813 · AP: 0.5754</p>
+          <p class="small">TN: 1104 · FP: 21 · FN: 69 · TP: 44</p>
         </article>
         <article class="card">
-          <div class="metric">0.945</div>
+          <div class="metric">0.944</div>
           <h3>1D-CNN</h3>
-          <p class="small">AF detected: 88 / 113 (77.9%)</p>
+          <p class="small">Threshold: 0.53 · AF detected: 90 / 113 (79.6%)</p>
+          <p class="small">Precision: 0.5422 · Recall: 0.7965 · F1: 0.6452</p>
+          <p class="small">Specificity: 0.9324 · AP: 0.5534</p>
+          <p class="small">TN: 1049 · FP: 76 · FN: 23 · TP: 90</p>
         </article>
       </div>
       <p class="small">
-        AF detected refers to true-positive AF recordings. ROC-AUC values and
-        counts are reported from the project's shared held-out test evaluation.
+        ROC-AUC is shown as the headline metric. AP denotes average precision;
+        TN, FP, FN, and TP denote true negatives, false positives, false negatives,
+        and true positives, respectively. All metrics are from the shared held-out
+        test evaluation.
       </p>
     </section>
 
