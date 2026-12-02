@@ -36,6 +36,8 @@
     .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 650; }
     .btn-light { background: white; color: var(--navy); }
     .btn-outline { border: 1px solid #b9d2e5; color: white; }
+    .btn-download { background: var(--navy); color: white; margin-top: 8px; }
+    .btn-download:hover { background: var(--blue); }
     main { padding: 52px 0 70px; }
     section { margin: 0 0 54px; }
     h2 { color: var(--navy); font-size: 1.65rem; margin: 0 0 12px; }
@@ -144,15 +146,22 @@
     <section id="data">
       <h2>Dataset access</h2>
       <div class="card dataset">
-        <h3>Normalized ECG data</h3>
+        <h3>Normalized ECG dataset</h3>
         <p>
-          The normalized dataset used by the project will be made available
-          through a dedicated data repository.
+          Download the preprocessed 30-second single-lead ECG dataset used in
+          this study. The archive is provided to support reproducibility of the
+          reported experiments.
         </p>
-        <p class="notice">
-          Dataset download link is being prepared. It will be added here once
-          the public data record has been published and its download URL has
-          been verified.
+        <p class="small"><strong>File:</strong> normalized_data.zip · <strong>Size:</strong> approximately 230.5 MB</p>
+        <a class="btn btn-download"
+           href="https://github.com/wxc050916-cmd/AF-Detection-Project/releases/download/v1.0-dataset/normalized_data.zip"
+           download="normalized_data.zip">
+          Download Normalized Dataset (.zip)
+        </a>
+        <p class="small">
+          The download is hosted as a GitHub Release asset. If the download does
+          not start automatically, use the button again or open the
+          <a href="https://github.com/wxc050916-cmd/AF-Detection-Project/releases/tag/v1.0-dataset">release page</a>.
         </p>
       </div>
     </section>
